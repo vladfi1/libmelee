@@ -133,7 +133,7 @@ def default_dolphin_info() -> DolphinInfo:
 
     # Read the settings file to determine which dolphin version to use
     settings_path = os.path.join(slippi_launcher, 'Settings')
-    with open(settings_path, 'r') as f:
+    with open(settings_path, 'r', encoding='utf-8') as f:
         settings = json.load(f)
     # Note: some users might be missing this flag.
     is_mainline = settings["settings"].get("useNetplayBeta", False)
