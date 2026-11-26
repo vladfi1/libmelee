@@ -8,7 +8,7 @@ dynamic = ["version"]
 description = "Open API written in Python 3 for making your own Smash Bros: Melee AI that works with Slippi Online"
 readme = "README.md"
 license = "LGPL-3.0-only"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 authors = [
     { name = "vladfi1", email = "vladfi2@gmail.com" },
     { name = "AltF4"},
@@ -16,7 +16,6 @@ authors = [
 keywords = ["dolphin", "AI", "video games", "melee", "ssbm", "smash bros", "slippi"]
 classifiers = [
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
