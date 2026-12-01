@@ -1,2 +1,2 @@
 """Version of libmelee """
-__version__ = '0.47.6'
+__version__ = '0.48.0'
