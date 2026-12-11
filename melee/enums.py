@@ -238,6 +238,36 @@ def from_internal(character):
         return 0x18
     return 0xFF
 
+# Not an enum, but close enough?
+COSTUMES: dict[Character, list[str]] = {
+    Character.DOC: ["default", "black", "green", "blue", "red"],
+    Character.MARIO: ["default", "green", "blue", "black", "yellow"],
+    Character.LUIGI: ["default", "pink", "blue", "white"],
+    Character.BOWSER: ["default", "black", "blue", "red"],
+    Character.PEACH: ["default", "green", "blue", "white", "daisy"],
+    Character.YOSHI: ["default", "teal", "pink", "yellow", "blue", "red"],
+    Character.DK: ["default", "green", "blue", "red", "black"],
+    Character.CPTFALCON: ["default", "blue", "green", "white", "red", "black"],
+    Character.GANONDORF: ["default", "purple", "green", "blue", "red"],
+    Character.FALCO: ["default", "green", "blue", "red"],
+    Character.FOX: ["default", "green", "blue", "red"],
+    Character.NESS: ["default", "green", "blue", "yellow"],
+    Character.POPO: ["default", "red", "orange", "green"],
+    Character.KIRBY: ["default", "white", "green", "red", "blue", "yellow"],
+    Character.SAMUS: ["default", "purple", "green", "black", "pink"],
+    Character.ZELDA: ["default", "white", "green", "blue", "red"],
+    Character.SHEIK: ["default", "black", "green", "blue", "red"],
+    Character.LINK: ["default", "white", "black", "blue", "red"],
+    Character.YLINK: ["default", "white", "black", "blue", "red"],
+    Character.PICHU: ["default", "green", "blue", "red"],
+    Character.PIKACHU: ["default", "green", "blue", "red"],
+    Character.JIGGLYPUFF: ["default", "crown", "green", "blue", "red"],
+    Character.MEWTWO: ["default", "green", "blue", "pink"],
+    Character.GAMEANDWATCH: ["default", "green", "blue", "red"],
+    Character.MARTH: ["default", "white", "black", "green", "red"],
+    Character.ROY: ["default", "yellow", "green", "blue", "red"],
+}
+
 class Button(Enum):
     """A single button on a GCN controller
 
